@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/mammon",
     "maintainers": [
       {
@@ -16,72 +16,115 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "mammon",
-    "name": "Mammon - The Demon of Greed and Wealth",
-    "aliases": [],
+    "name": "Mammon",
+    "aliases": [
+      { "name": "Māmōnā", "language": "Aramaic", "meaning": "wealth, riches" },
+      { "name": "Mamonas", "language": "Greek (Hellenistic)", "meaning": "transliteration of Aramaic māmōnā" },
+      { "name": "Mammona", "language": "Latin (Vulgate)" }
+    ],
     "category": "DEMON_ANGEL",
-    "subcategory": "Unknown",
+    "subcategory": "Personification of greed and wealth",
     "tags": [
-      "folklore",
-      "mythology"
+      "demon",
+      "greed",
+      "wealth",
+      "biblical",
+      "christian-theology",
+      "personification",
+      "seven-princes-of-hell"
     ],
     "status": "documented",
     "description": {
-      "summary": "So if you have not been trustworthy in handling worldly wealth [unrighteous mammon], who will trust you with true riches?",
-      "full": "So if you have not been trustworthy in handling worldly wealth [unrighteous mammon], who will trust you with true riches?"
+      "summary": "A biblical and later Christian personification of wealth and greed. Originally an Aramaic word for 'riches' used in the Gospels, Mammon was later treated in Christian thought as a false god and, in medieval and Renaissance literature, as a fallen angel and demon of avarice.",
+      "full": "Mammon (Aramaic māmōnā, 'wealth' or 'riches') appears in the New Testament Gospels of Matthew (6:24) and Luke (16:9-13) as the personification of material wealth opposed to God: 'Ye cannot serve God and mammon.' In the Aramaic and Hebrew background, the term simply means money or property, but in the Greek and Latin reception of the Gospels it was treated as a name for an alternative master and increasingly personified. From late antiquity onward, Christian writers such as Gregory of Nyssa, Cyprian, and Jerome treated Mammon as a demonic power; medieval and early modern demonologies sometimes ranked him among the 'princes of Hell' as the demon of greed. In Edmund Spenser's Faerie Queene (Book II, 1590) Mammon presides over a cave of worldly riches; in John Milton's Paradise Lost (1667) Mammon is one of the fallen angels, characterized by greed even before the fall. Thomas Carlyle's Past and Present (1843) coined the influential phrase 'Gospel of Mammonism' to describe Victorian commercial materialism, and Jacques Collin de Plancy's Dictionnaire Infernal (1818, expanded 1863) lists Mammon among the demonic hierarchy."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Aramaic מָמוֹנָא (māmōnā), 'wealth' or 'riches'; passed into Hellenistic Greek (μαμωνᾶς), then Latin (mammona) via the Vulgate, then English via the Bible.",
+      "meaning": "'Wealth', 'property', or 'that in which one trusts' (a sense suggested in some Mishnaic Hebrew etymologies).",
+      "first_use": "1st century CE in the Greek Gospels of Matthew and Luke; widespread Christian English usage from the 14th century (Wycliffe Bible) onward."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "DEMON_ANGEL",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Personification / demon",
+      "subtype": "Demon of greed and wealth",
+      "variant": "Christian / Western"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "lucifer", "name": "Lucifer", "relationship": "related", "description": "Fellow fallen angel in the Christian demonological tradition" },
+      { "id": "beelzebub", "name": "Beelzebub", "relationship": "related", "description": "Gregory of Nyssa identified Mammon with Beelzebub" },
+      { "id": "asmodeus", "name": "Asmodeus", "relationship": "similar", "description": "Demon of lust in Christian and Jewish tradition; commonly listed alongside Mammon among the 'princes of Hell'" },
+      { "id": "plutus", "name": "Plutus", "relationship": "similar", "description": "Greek personification of wealth, sometimes paralleled with Mammon" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Personified figure of wealth", "description": "Depicted in medieval and Renaissance art as a richly-dressed figure or as a demon presiding over hoards of gold", "frequency": "common" }
+      ],
+      "morphology": "As a literary and iconographic figure, Mammon's appearance varies — from a richly-clad merchant-king (Spenser) to a gold-obsessed fallen angel (Milton) to a more conventional horned demon in later occult literature."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Embodiment of greed", "description": "Inspires and personifies the love of wealth set against the love of God", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Bestowal of worldly riches", "description": "In Spenser's allegory, Mammon is custodian of all the wealth of the world and offers it to those who will serve him", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "neutral",
+      "social_structure": "variable",
+      "habitat_preference": ["caves of treasure (Spenser)", "Pandemonium (Milton)", "the human heart given over to greed"],
+      "patterns": [
+        "Tempts mortals with material wealth",
+        "Serves as foil to spiritual devotion in Christian moral teaching"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
+      "description": "A figure of Christian theology and Western literature; not tied to a specific geographic locale.",
       "continents": [],
       "countries": [],
-      "regions": []
+      "regions": ["Christian world", "Western literary tradition"]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1st century CE",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Gospel of Matthew (6:24) and Gospel of Luke (16:9-13)"
+      },
+      "peak_activity_periods": [
+        { "period": "Middle Ages", "description": "Patristic and medieval Christian writers personify Mammon as a demonic power and place him among the 'princes of Hell'." },
+        { "period": "1590–1667", "description": "Spenser's Faerie Queene and Milton's Paradise Lost cement Mammon as a major literary figure of Western Christianity." },
+        { "period": "19th century", "description": "Carlyle's 'Gospel of Mammonism' (1843) and Collin de Plancy's Dictionnaire Infernal expand his cultural reach into critiques of industrial capitalism and into popular demonology." }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Semitic-language word for wealth (Aramaic māmōnā), incorporated into the Greek Gospels and from there into Christian theology and Western literature.",
+      "earliest_accounts": "Gospel of Matthew 6:24 and Gospel of Luke 16:9-13 (1st century CE).",
+      "folklore_connections": "Christian demonological tradition; literary reflection of wealth-personification figures such as Greek Plutus."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "0050-01-01", "event": "Mammon appears in the Gospels of Matthew (6:24) and Luke (16:9-13) as a personification of wealth opposed to God", "significance": "Establishes the term in Christian scripture", "source": "New Testament" },
+      { "date": "0400-01-01", "event": "Patristic writers (Cyprian, Jerome, Gregory of Nyssa) interpret Mammon as a demonic power; Gregory of Nyssa identifies Mammon with Beelzebub", "significance": "Personifies the term as a named demon", "source": "Patristic writings" },
+      { "date": "1590-01-01", "event": "Edmund Spenser depicts Mammon as the keeper of a cave of worldly wealth in The Faerie Queene, Book II", "significance": "Major early modern literary personification", "source": "Spenser, The Faerie Queene (1590)" },
+      { "date": "1667-01-01", "event": "John Milton portrays Mammon as a fallen angel obsessed with the gold of Heaven in Paradise Lost", "significance": "Definitive English literary portrait of Mammon", "source": "Milton, Paradise Lost (1667)" },
+      { "date": "1818-01-01", "event": "Jacques Collin de Plancy's Dictionnaire Infernal lists Mammon in the hierarchy of Hell (later editions through 1863 add iconography)", "significance": "Embeds Mammon in popular demonology", "source": "Collin de Plancy, Dictionnaire Infernal" },
+      { "date": "1843-01-01", "event": "Thomas Carlyle's Past and Present coins the phrase 'Gospel of Mammonism' to attack Victorian commercial culture", "significance": "Repurposes Mammon as a critique of industrial capitalism", "source": "Carlyle, Past and Present (1843)" }
+    ],
+    "modern_era": "In contemporary culture Mammon survives chiefly as a literary, theological, and rhetorical figure: a shorthand for the worship of wealth in critiques of capitalism, in theology, and in fantasy fiction, games, and metal music drawing on the medieval demonological hierarchy."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +135,120 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": []
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Demon of greed",
+        "description": "Mammon is a real demonic power in Christian and post-Christian demonology, presiding over the sin of avarice.",
+        "proponents": ["Patristic Christian writers", "Medieval demonologists", "Jacques Collin de Plancy"],
+        "evidence_cited": ["Patristic interpretation of Gospel passages", "Medieval and early modern demonological texts"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Linguistic / theological personification",
+        "description": "Mammon is not a being but the personification of an Aramaic word for wealth; later demonological 'Mammon' is a literary and theological development built on this base.",
+        "proponents": ["Modern biblical scholars"],
+        "evidence_cited": ["Aramaic and Mishnaic Hebrew evidence for māmōn meaning property/wealth", "Absence of Mammon as a named being in earlier Jewish tradition"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Christian theological and homiletic tradition on the love of money",
+        "Medieval lists of the 'princes of Hell'"
+      ],
+      "stories": [
+        "Spenser's Cave of Mammon (Faerie Queene II)",
+        "Milton's Mammon among the fallen angels (Paradise Lost)"
+      ],
+      "beliefs": "In Christian moral teaching, to 'serve Mammon' is to give one's allegiance to wealth in place of God; this remains a live image in preaching and ethics."
     },
     "popular_culture": {
-      "literature": [],
+      "literature": [
+        "Edmund Spenser, The Faerie Queene, Book II (1590)",
+        "John Milton, Paradise Lost (1667)",
+        "Thomas Carlyle, Past and Present (1843)",
+        "Jacques Collin de Plancy, Dictionnaire Infernal (1818, expanded 1863)"
+      ],
       "film_tv": [],
-      "games": [],
-      "other": []
+      "games": [
+        "Mammon appears as a demon in numerous tabletop and video role-playing games (e.g. Dungeons & Dragons, Shin Megami Tensei)"
+      ],
+      "music": [],
+      "other": [
+        "'Mammonism' is widely used as a term in Christian and socialist critiques of capitalism following Carlyle"
+      ]
     }
   },
+
   "research": {
     "researchers": [],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Mammon is studied within biblical philology, patristics, medieval demonology, and early modern English literature."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-mammon",
+      "type": "website",
+      "title": "Mammon",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mammon",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "kjv-matthew-624",
+      "type": "book",
+      "title": "Gospel of Matthew, ch. 6 v. 24",
+      "publication": "King James Bible (1611)"
+    },
+    {
+      "id": "kjv-luke-16",
+      "type": "book",
+      "title": "Gospel of Luke, ch. 16",
+      "publication": "King James Bible (1611)"
+    },
+    {
+      "id": "spenser-faerie-queene-1590",
+      "type": "book",
+      "title": "The Faerie Queene, Book II",
+      "authors": ["Edmund Spenser"],
+      "date": "1590"
+    },
+    {
+      "id": "milton-paradise-lost-1667",
+      "type": "book",
+      "title": "Paradise Lost",
+      "authors": ["John Milton"],
+      "date": "1667"
+    },
+    {
+      "id": "carlyle-past-and-present-1843",
+      "type": "book",
+      "title": "Past and Present",
+      "authors": ["Thomas Carlyle"],
+      "date": "1843"
+    },
+    {
+      "id": "collin-de-plancy-dictionnaire-infernal",
+      "type": "book",
+      "title": "Dictionnaire Infernal",
+      "authors": ["Jacques Auguste Simon Collin de Plancy"],
+      "date": "1863"
+    }
+  ]
 }
